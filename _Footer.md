@@ -1,1 +1,1 @@
-Requirements: godot 4.5/Basic knowledge of gdscipt or c# ( only if wanna )
+# Requirements: godot 4.5/Basic knowledge of gdscipt or c# ( only if wanna )
