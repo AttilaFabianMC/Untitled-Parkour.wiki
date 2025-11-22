@@ -1,1 +1,1 @@
-Welcome to the Untitled-Parkour wiki!
+This is the starting point!
